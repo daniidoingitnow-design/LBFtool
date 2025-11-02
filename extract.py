@@ -1,4 +1,6 @@
-#!/usr/bin/env python3
+python -m pip install pycryptodome
+
+
 # -*- coding: utf-8 -*-
 
 ### Settings ###

@@ -1,4 +1,8 @@
-# Byte-compiled / optimized / DLL files
+# python extract.py LGBackup_170828^01.lbf
+python extract.py LGBackup_12345.lbf
+
+
+
 __pycache__/
 *.py[cod]
 *$py.class
